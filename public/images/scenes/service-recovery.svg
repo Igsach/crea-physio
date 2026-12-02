@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" rx="24" fill="#F3F8F5"/>
+  <rect x="0" y="425" width="800" height="135" fill="#DCECE3"/>
+
+  <!-- Parallel gait training rail -->
+  <line x1="160" y1="286" x2="160" y2="428" stroke="#19354D" stroke-width="12" stroke-linecap="round"/>
+  <line x1="640" y1="286" x2="640" y2="428" stroke="#19354D" stroke-width="12" stroke-linecap="round"/>
+  <line x1="140" y1="286" x2="660" y2="286" stroke="#178C83" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Older adult stepping calmly with support -->
+  <path d="M312 318L298 424" stroke="#3B5974" stroke-width="22" stroke-linecap="round"/>
+  <path d="M350 318L374 416" stroke="#3B5974" stroke-width="22" stroke-linecap="round"/>
+  <path d="M300 212C300 194 316 184 334 184C352 184 366 196 366 216L362 320H304L300 212Z" fill="#B5D9C2"/>
+  <circle cx="334" cy="152" r="24" fill="#E8B99B"/>
+  <path d="M310 148C314 130 334 124 352 130C358 134 362 144 358 152C342 142 324 142 310 148Z" fill="#CBD5E1"/>
+  <path d="M304 224L258 286" stroke="#E8B99B" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Physiotherapist guiding beside -->
+  <path d="M472 318L465 424" stroke="#19354D" stroke-width="22" stroke-linecap="round"/>
+  <path d="M510 318L522 424" stroke="#19354D" stroke-width="22" stroke-linecap="round"/>
+  <path d="M462 212C462 194 478 184 495 184C512 184 526 196 526 216L522 320H466L462 212Z" fill="#178C83"/>
+  <circle cx="495" cy="152" r="24" fill="#C98F6B"/>
+  <path d="M471 148C473 130 492 124 510 130C518 134 522 144 518 152C502 142 485 142 471 148Z" fill="#19354D"/>
+  <path d="M464 224L405 248" stroke="#C98F6B" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Step block -->
+  <rect x="352" y="402" width="90" height="24" rx="6" fill="#19354D"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" rx="24" fill="#F3F8F5"/>
+  <rect x="0" y="425" width="800" height="135" fill="#DCECE3"/>
+  <!-- Force plate mat -->
+  <rect x="190" y="410" width="420" height="22" rx="10" fill="#19354D"/>
+  <rect x="220" y="414" width="160" height="12" rx="6" fill="#178C83"/>
+  <rect x="420" y="414" width="160" height="12" rx="6" fill="#B5D9C2"/>
+
+  <!-- Kinetic graphic waves -->
+  <path d="M70 150C170 95 290 95 390 155" stroke="#B5D9C2" stroke-width="4" stroke-linecap="round"/>
+  <path d="M460 120C555 85 650 95 730 148" stroke="#178C83" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- Athlete on single-leg balance / knee assessment -->
+  <path d="M350 315L345 412" stroke="#19354D" stroke-width="22" stroke-linecap="round"/>
+  <path d="M385 315L428 360L412 396" stroke="#19354D" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M335 208C335 190 350 180 368 180C386 180 400 192 400 212L396 318H338L335 208Z" fill="#178C83"/>
+  <circle cx="368" cy="148" r="24" fill="#D9A384"/>
+  <path d="M344 146C346 128 364 120 382 126C392 130 396 142 390 150C376 140 358 140 344 146Z" fill="#19354D"/>
+  <path d="M338 214L295 245" stroke="#D9A384" stroke-width="14" stroke-linecap="round"/>
+  <path d="M396 214L440 245" stroke="#D9A384" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Physiotherapist observing with tablet -->
+  <path d="M555 318L548 424" stroke="#263746" stroke-width="22" stroke-linecap="round"/>
+  <path d="M590 318L602 424" stroke="#263746" stroke-width="22" stroke-linecap="round"/>
+  <path d="M544 214C544 196 558 186 575 186C592 186 606 198 606 218L602 320H546L544 214Z" fill="#19354D"/>
+  <circle cx="575" cy="154" r="24" fill="#E8B99B"/>
+  <path d="M551 150C554 132 572 126 590 132C598 136 602 146 598 152C584 142 565 142 551 150Z" fill="#19354D"/>
+  <path d="M548 224L508 265L528 282" stroke="#E8B99B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="488" y="264" width="44" height="32" rx="6" fill="#FFFFFF" stroke="#178C83" stroke-width="3"/>
+
+  <!-- Symmetry readout card -->
+  <rect x="86" y="218" width="180" height="108" rx="16" fill="#FFFFFF" stroke="#CDE4D6" stroke-width="2"/>
+  <rect x="106" y="242" width="110" height="10" rx="5" fill="#19354D"/>
+  <rect x="106" y="266" width="140" height="10" rx="5" fill="#E5F1EA"/>
+  <rect x="106" y="266" width="118" height="10" rx="5" fill="#178C83"/>
+  <rect x="106" y="290" width="140" height="10" rx="5" fill="#E5F1EA"/>
+  <rect x="106" y="290" width="112" height="10" rx="5" fill="#B5D9C2"/>
+</svg>

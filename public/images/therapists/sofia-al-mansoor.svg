@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <linearGradient id="pbg5" x1="0" y1="0" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F8F5"/>
+      <stop offset="100%" stop-color="#DCECE3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" rx="24" fill="url(#pbg5)"/>
+  <circle cx="200" cy="210" r="145" fill="#FFFFFF" fill-opacity="0.65"/>
+  <!-- Shoulders & Navy Tunic -->
+  <path d="M72 480C78 378 128 332 200 332C272 332 322 378 328 480H72Z" fill="#19354D"/>
+  <path d="M168 334L200 378L232 334" fill="#FFFFFF"/>
+  <!-- Neck -->
+  <rect x="176" y="276" width="48" height="66" rx="20" fill="#DBA686"/>
+  <!-- Hair -->
+  <path d="M130 226C128 158 160 124 200 124C240 124 272 158 270 226L252 272H148L130 226Z" fill="#2B211E"/>
+  <!-- Face -->
+  <circle cx="200" cy="202" r="64" fill="#E4B496"/>
+  <path d="M138 186C148 144 176 130 206 132C236 134 256 154 262 186C236 162 178 162 138 186Z" fill="#2B211E"/>
+  <!-- Eyes & smile -->
+  <circle cx="176" cy="202" r="5" fill="#19354D"/>
+  <circle cx="224" cy="202" r="5" fill="#19354D"/>
+  <path d="M180 228C190 238 210 238 220 228" stroke="#8C533D" stroke-width="4" stroke-linecap="round"/>
+  <!-- Badge -->
+  <rect x="234" y="402" width="46" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="242" y="410" width="30" height="4" rx="2" fill="#178C83"/>
+  <rect x="242" y="418" width="20" height="4" rx="2" fill="#B5D9C2"/>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F8F5"/>
+      <stop offset="55%" stop-color="#E7F2EC"/>
+      <stop offset="100%" stop-color="#D5EAE0"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="760" y1="40" x2="260" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#178C83"/>
+      <stop offset="100%" stop-color="#116D66"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#224766"/>
+      <stop offset="100%" stop-color="#19354D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="640" rx="28" fill="url(#bgGrad)"/>
+
+  <!-- Architectural studio window -->
+  <rect x="520" y="54" width="360" height="390" rx="18" fill="#FFFFFF" fill-opacity="0.82"/>
+  <line x1="700" y1="54" x2="700" y2="444" stroke="#D5EAE0" stroke-width="5"/>
+  <line x1="520" y1="248" x2="880" y2="248" stroke="#D5EAE0" stroke-width="5"/>
+  <polygon points="520,54 880,54 610,560 170,560" fill="url(#sunbeam)"/>
+
+  <!-- Subtle kinetic movement arcs -->
+  <path d="M90 170C210 90 365 95 470 185" stroke="#B5D9C2" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+  <path d="M120 205C220 135 345 140 435 215" stroke="#178C83" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Floor -->
+  <rect x="0" y="505" width="960" height="135" fill="#E3EFE8"/>
+  <line x1="0" y1="505" x2="960" y2="505" stroke="#C5DFCF" stroke-width="2"/>
+
+  <!-- Cork yoga / movement mat -->
+  <rect x="210" y="492" width="480" height="24" rx="12" fill="#178C83" fill-opacity="0.18"/>
+  <rect x="220" y="496" width="460" height="14" rx="7" fill="#178C83" fill-opacity="0.32"/>
+
+  <!-- Botanical plant accent (right) -->
+  <rect x="786" y="420" width="58" height="86" rx="12" fill="#FFFFFF" stroke="#B5D9C2" stroke-width="2"/>
+  <path d="M815 420C815 375 785 335 760 315C792 315 814 345 815 395Z" fill="#7FB896"/>
+  <path d="M815 420C815 360 830 305 858 282C860 322 842 368 815 412Z" fill="#178C83" fill-opacity="0.7"/>
+  <path d="M815 420C802 365 802 308 815 268C830 308 830 365 815 420Z" fill="#9ACBB0"/>
+
+  <!-- Wall clinical frame -->
+  <rect x="112" y="106" width="160" height="114" rx="14" fill="#FFFFFF" stroke="#D1E6D9" stroke-width="2"/>
+  <path d="M142 178C165 146 196 146 218 178" stroke="#178C83" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="180" cy="144" r="10" fill="#B5D9C2"/>
+  <line x1="142" y1="194" x2="242" y2="194" stroke="#E0ECE5" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Physiotherapist figure (left, guiding posture/arm) -->
+  <ellipse cx="328" cy="508" rx="56" ry="10" fill="#19354D" fill-opacity="0.12"/>
+  <!-- Legs -->
+  <path d="M306 376L294 494" stroke="#19354D" stroke-width="24" stroke-linecap="round"/>
+  <path d="M348 376L366 494" stroke="#19354D" stroke-width="24" stroke-linecap="round"/>
+  <ellipse cx="290" cy="498" rx="18" ry="8" fill="#FFFFFF" stroke="#19354D" stroke-width="2"/>
+  <ellipse cx="370" cy="498" rx="18" ry="8" fill="#FFFFFF" stroke="#19354D" stroke-width="2"/>
+  <!-- Torso (Navy clinical top) -->
+  <path d="M294 260C294 242 310 232 330 232C350 232 366 244 366 264L362 378H296L294 260Z" fill="url(#navyGrad)"/>
+  <path d="M318 234L330 256L342 234" fill="#FFFFFF" fill-opacity="0.88"/>
+  <!-- Therapist guiding arm -->
+  <path d="M358 258L438 240L472 222" stroke="#E8B99B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M300 264L284 328" stroke="#E8B99B" stroke-width="15" stroke-linecap="round"/>
+  <!-- Head & hair -->
+  <circle cx="332" cy="198" r="27" fill="#E8B99B"/>
+  <path d="M305 196C305 174 323 164 342 168C356 171 362 185 358 196C348 184 320 182 305 196Z" fill="#2A3E52"/>
+  <circle cx="302" cy="194" r="10" fill="#2A3E52"/>
+
+  <!-- Patient figure (center-right, performing gentle overhead/shoulder mobility arc) -->
+  <ellipse cx="515" cy="508" rx="60" ry="10" fill="#19354D" fill-opacity="0.12"/>
+  <!-- Legs -->
+  <path d="M495 376L485 494" stroke="#36536E" stroke-width="24" stroke-linecap="round"/>
+  <path d="M536 376L552 494" stroke="#36536E" stroke-width="24" stroke-linecap="round"/>
+  <ellipse cx="482" cy="498" rx="18" ry="8" fill="#178C83"/>
+  <ellipse cx="556" cy="498" rx="18" ry="8" fill="#178C83"/>
+  <!-- Torso (Teal active wear) -->
+  <path d="M482 262C482 242 496 232 516 232C536 232 550 244 550 264L546 378H486L482 262Z" fill="url(#tealGrad)"/>
+  <!-- Raised arm in gentle mobility arc -->
+  <path d="M542 254L572 192L544 150" stroke="#D9A384" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M486 258L470 222" stroke="#D9A384" stroke-width="15" stroke-linecap="round"/>
+  <!-- Resistance band loop -->
+  <path d="M466 222C498 205 520 175 544 150" stroke="#B5D9C2" stroke-width="5" stroke-linecap="round"/>
+  <!-- Head -->
+  <circle cx="515" cy="196" r="27" fill="#D9A384"/>
+  <path d="M488 190C490 170 508 162 526 167C538 170 544 182 541 194C526 183 503 182 488 190Z" fill="#19354D"/>
+
+  <!-- Floating Mobility Metric Card (clean UI editorial detail) -->
+  <rect x="618" y="294" width="218" height="106" rx="18" fill="#FFFFFF" fill-opacity="0.95" stroke="#CDE4D6" stroke-width="2"/>
+  <circle cx="654" cy="332" r="16" fill="#F3F8F5"/>
+  <path d="M647 332L652 337L662 326" stroke="#178C83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="682" y="320" width="118" height="10" rx="5" fill="#19354D"/>
+  <rect x="682" y="338" width="84" height="8" rx="4" fill="#B5D9C2"/>
+  <rect x="640" y="366" width="170" height="12" rx="6" fill="#F3F8F5"/>
+  <rect x="640" y="366" width="132" height="12" rx="6" fill="#178C83"/>
+</svg>
