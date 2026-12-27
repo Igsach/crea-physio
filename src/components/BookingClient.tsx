@@ -301,7 +301,7 @@ export function BookingClient() {
                   const matchesService = t.specialties.includes(selectedService.title);
                   return (
                     <option key={t.slug} value={t.slug}>
-                      {t.name} {matchesService ? "★ Specialty Match" : ""}
+                      {t.name} {matchesService ? "(Specialty Match)" : ""}
                     </option>
                   );
                 })}

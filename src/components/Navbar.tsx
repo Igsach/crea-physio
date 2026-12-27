@@ -32,15 +32,15 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-[#DCEAE2] bg-white/95 backdrop-blur-md">
       {/* Subtle Top Info Bar */}
-      <div className="bg-[#19354D] px-4 py-1.5 text-xs text-white/90">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
+      <div className="bg-[#19354D] text-xs text-white/90">
+        <div className="mx-auto hidden max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-1.5 sm:flex">
           <p className="truncate">
             Crea Physio Portfolio Demo • Calm, Evidence-Informed Rehabilitation Centre
           </p>
           <div className="flex items-center gap-4">
             <Link
               href="/enquiries"
-              className="hidden text-[#B5D9C2] underline-offset-2 hover:underline sm:inline"
+              className="text-[#B5D9C2] underline-offset-2 hover:underline"
             >
               Patient Enquiry Dashboard
             </Link>
@@ -48,6 +48,26 @@ export function Navbar() {
               <Phone className="h-3.5 w-3.5 text-[#B5D9C2]" aria-hidden="true" />
               {siteConfig.contact.phone}
             </span>
+          </div>
+        </div>
+        {/* Mobile single-line marquee */}
+        <div className="crea-marquee overflow-hidden whitespace-nowrap py-1.5 sm:hidden" aria-label="Centre info and contact">
+          <div className="crea-marquee-track">
+            {[0, 1].map((dup) => (
+              <span key={dup} aria-hidden={dup === 1} className="inline-flex items-center gap-5 pr-7">
+                <span>Crea Physio Portfolio Demo • Calm, Evidence-Informed Rehabilitation Centre</span>
+                <span className="h-1 w-1 rounded-full bg-[#B5D9C2]/80" aria-hidden="true" />
+                <Link href="/enquiries" tabIndex={dup === 1 ? -1 : undefined} className="text-[#B5D9C2]">
+                  Patient Enquiry Dashboard
+                </Link>
+                <span className="h-1 w-1 rounded-full bg-[#B5D9C2]/80" aria-hidden="true" />
+                <span className="inline-flex items-center gap-1.5 text-white/90">
+                  <Phone className="h-3 w-3 text-[#B5D9C2]" aria-hidden="true" />
+                  {siteConfig.contact.phone}
+                </span>
+                <span className="h-1 w-1 rounded-full bg-[#B5D9C2]/80" aria-hidden="true" />
+              </span>
+            ))}
           </div>
         </div>
       </div>
